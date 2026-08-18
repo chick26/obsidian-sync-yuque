@@ -1,3 +1,5 @@
+
+
 # Obsidian Sync Yuque
 
 > Obsidian-语雀 同步
@@ -23,7 +25,7 @@
 - 🔐 登陆并获取你的账户信息
 - ❤️ 享受同步的快乐
 ---
-## 📖 Referfence
+## 📖 Reference
 
 - [Doc-文档·语雀](https://www.yuque.com/yuque/developer/doc)
 - [Obsidian Plugin Developer Docs](https://marcus.se.net/obsidian-plugin-docs/)
